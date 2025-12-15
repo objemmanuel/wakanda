@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* custom effects */
+@layer utilities {
+  .wakanda-pattern {
+    background:
+      radial-gradient(circle at center, rgba(255,255,255,0.04), transparent 55%),
+      repeating-linear-gradient(
+        45deg,
+        rgba(255,255,255,0.04) 0px,
+        rgba(255,255,255,0.04) 1px,
+        transparent 1px,
+        transparent 18px
+      ),
+      #0a0f0d;
+  }
+
+  .green-glow {
+    text-shadow:
+      0 0 10px rgba(0,255,140,.7),
+      0 0 30px rgba(0,255,140,.4);
+  }
+
+  .bar-glow {
+    box-shadow: 0 0 12px rgba(0,255,140,.8);
+  }
+}

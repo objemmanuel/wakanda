@@ -1,0 +1,78 @@
+/* General Preloader Styles */
+.preloader-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #1a1a1a; /* Dark background color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Ensure it's on top of everything */
+    /* Add the subtle repeating geometric background pattern here */
+    background-image: url('path/to/your/pattern.svg'); 
+    background-size: 50px;
+}
+
+.preloader-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 80vw;
+}
+
+/* Logos Section */
+.start__logos {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    /* Add any initial styling for opacity/transform here if not using GSAP set() */
+}
+
+.start__logos__divider {
+    margin: 0 10px;
+}
+
+.start__logo svg {
+    display: block;
+    width: auto;
+}
+.start__logo--sprite { width: 70px; }
+.start__logo--marvel img { height: 40px; } /* Adjust size as needed */
+
+/* Main Title */
+.main-title-container {
+    text-align: center;
+    color: white;
+    font-family: sans-serif; /* Use the actual font from the site */
+}
+
+.the-text {
+    font-size: 1.5rem;
+    margin-bottom: -15px; /* Pull "THE" closer to the main title */
+}
+
+/* Loading Bar */
+.loading-bar-container {
+    width: 250px; /* Define a fixed width for the bar container */
+    margin-top: 25px;
+    display: flex;
+    align-items: center;
+}
+
+.loading-bar {
+    height: 3px;
+    background-color: #00FF00; /* Neon green color */
+    transform-origin: left;
+    transform: scaleX(0); /* Initial state for GSAP animation */
+    flex-grow: 1;
+}
+
+.loading-text, .loading-text-percent {
+    color: #00FF00;
+    font-size: 0.9rem;
+    font-family: monospace; /* A techy font for the number */
+    margin-left: 10px;
+}
